@@ -1,0 +1,21 @@
+{
+  "name": "bookit-mobile",
+  "version": "1.0.0",
+  "description": "BookIt is a mobile app for booking barber and salon appointments.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BookIt2/bookit-mobile.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/BookIt2/bookit-mobile/issues"
+  },
+  "homepage": "https://github.com/BookIt2/bookit-mobile#readme"
+}
